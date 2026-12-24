@@ -1,0 +1,93 @@
+.checkout-container {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.checkout-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2e7d32;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.checkout-container label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  color: #333;
+}
+
+.checkout-container input,
+.checkout-container select {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid #c8e6c9;
+  border-radius: 8px;
+  background: #f9fff9;
+  transition: border-color 0.3s;
+}
+
+.checkout-container input:focus,
+.checkout-container select:focus {
+  border-color: #43a047;
+  outline: none;
+  box-shadow: 0 0 5px rgba(67, 160, 71, 0.3);
+}
+
+.checkout-container button {
+  width: 100%;
+  padding: 0.9rem;
+  font-size: 16px;
+  font-weight: bold;
+  background: #43a047;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.checkout-container button:hover {
+  background: #2e7d32;
+}
+
+.checkout-container button:active {
+  background: #1b5e20;
+}
+
+/* Nice subtle animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* Success Message */
+.success-message {
+  background: #e8f5e9;
+  color: #1b5e20;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid #a5d6a7;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Error Message */
+.error-message {
+  background: #ffebee;
+  color: #b71c1c;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid #ef9a9a;
+  animation: fadeIn 0.3s ease-in-out;
+}

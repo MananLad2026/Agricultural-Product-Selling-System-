@@ -1,0 +1,33 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #66bb6a, #43a047);
+  color: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+  margin: 0 0.8rem;
+  color: white;
+  font-weight: 600;
+}
+
+
+.navbar a {
+  transition: color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+.navbar a:hover {
+  text-decoration: underline;
+  color: #ffd600;
+  background: rgba(255,255,255,0.08);
+  box-shadow: 0 2px 8px rgba(67,160,71,0.12);
+  border-radius: 6px;
+  padding: 0.2rem 0.5rem;
+}
+
+.username {
+  margin: 0 1rem;
+  font-style: italic;
+}
